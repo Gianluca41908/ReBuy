@@ -1,0 +1,247 @@
+:root {
+
+    --first-color: rgb(0, 0, 51);
+    --secondary-color: rgb(240, 240, 240);
+    --accent-color: rgb(184, 134, 11);
+    --bs-dark-rgb: 33, 37, 41 !important;
+    --bs-dark: #212529 !important;
+    --first-color-o: rgba(0, 0, 51, .90);
+    --first-color-auth: rgba(0, 0, 51, .80);
+
+}
+
+:root.light-mode {
+    --first-color: rgb(240, 240, 240);
+    --secondary-color: rgb(0, 0, 51);
+    --accent-color: rgb(184, 134, 11);
+    --bs-dark-rgb: 240, 240, 240 !important;
+    --bs-dark: rgb(240, 240, 240) !important;
+    --first-color-o: white;
+    --first-color-auth: rgba(240, 240, 240, .90);
+
+}
+
+* {
+
+    color: var(--secondary-color);
+    margin: 0;
+    padding: 0;
+
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+
+    font-family: "Cinzel", serif;
+
+}
+
+.ta {
+
+    color: var(--accent-color);
+
+}
+
+.tf {
+
+    color: var(--first-color);
+
+}
+
+.ts {
+
+    color: var(--secondary-color);
+
+}
+
+.bga {
+
+    background-color: var(--accent-color);
+
+}
+
+.bgs {
+
+    background-color: var(--secondary-color);
+
+}
+
+.bgf {
+
+    background-color: var(--first-color);
+
+}
+
+nav a {
+
+    color: black !important;
+    font-size: 1.1rem !important;
+
+}
+
+.font-h1 {
+
+    font-family: "Bonheur Royale", cursive;
+
+}
+
+.btn-form:hover {
+    border: 2px solid var(--accent-color);
+    background-color: var(--first-color);
+}
+
+/* NAVBAR */
+.btn-search {
+    border: solid 1px var(--accent-color);
+
+    &:hover {
+        background-color: var(--accent-color);
+
+        .icon-search {
+            color: var(--secondary-color);
+        }
+    }
+}
+
+.icon-search {
+    color: var(--accent-color);
+}
+
+.input-search:focus {
+    border-color: transparent;
+    box-shadow: 0 0 0 .25rem rgba(184, 134, 11, .25);
+
+
+}
+
+.input-search::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 24px;
+    width: 24px;
+    background: url('/public/media/download.svg') no-repeat center center;
+    background-size: contain;
+    cursor: pointer;
+}
+
+/* Bottoni accetta e rifiuta: */
+.btn-a:hover {
+
+    border: 2px solid green !important;
+    background-color: var(--first-color) !important;
+
+}
+
+.btn-r:hover {
+
+    border: 2px solid red !important;
+    background-color: var(--first-color) !important;
+
+}
+
+/* form */
+.img-preview {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 120px;
+    width: 120px;
+}
+
+/* .card{
+    border: 2px solid var(--accent-color);
+} */
+
+.badge {
+    top: 6px;
+}
+
+.delete-button {
+    top: -15px;
+    right: -15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 12px;
+    background-color: rgba(255, 0, 0, 0.7);
+}
+
+.input-search-home {
+    width: 75vw;
+}
+
+@media (min-width: 768px) {
+    .input-search-home {
+        width: 40vw;
+    }
+}
+
+@media (min-width: 1200px) {
+    .input-search-home {
+        width: 20vw;
+    }
+}
+
+.dropdown-item:hover {
+
+    color: rgb(0, 0, 51) !important;
+
+}
+
+.btn-hover:hover {
+
+    background-color: var(--first-color-o);
+
+}
+
+.form-text{
+    color: rgb(240, 240, 240);
+}
+
+.bg-form{
+    background-color: rgb(0, 0, 51);
+}
+
+.form-text-dark{
+    color: black;
+}
+
+.form-select-width{
+    width: 100%;
+}
+
+@media (min-width: 1024px) {
+    .form-select-width{
+        width: 50%;
+    }
+}
+
+@media (min-width: 1920px) {
+    .form-select-width{
+        width: 27%;
+    }
+}
+
+.form-text-btn{
+    color: rgb(240, 240, 240);
+    &:hover{
+        color: rgb(184, 134, 11);
+    }
+}
+
+.burger-icon{
+    font-size: 26px;
+    
+}
+
+.navbar-toggler{
+    border: none;
+    color: transparent;
+}
